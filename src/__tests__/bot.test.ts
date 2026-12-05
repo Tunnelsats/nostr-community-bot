@@ -1352,7 +1352,7 @@ describe("NostrCommunityBot", () => {
       banner: "https://example.com/banner.jpg",
       about: "Lightning Hybrid Mode",
       lud06: "lnurl1example",
-      lud16: "info@ln.tunnelsats.com",
+      lud16: "info@tunnelsats.com",
       website: "https://tunnelsats.com",
       nip05: "tunnelsats@tunnelsats.com",
     };
